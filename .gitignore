@@ -1,0 +1,9 @@
+# Capturas e scripts locais usados durante a preparação
+aula-24/verificacao-*.png
+aula-24/*.cjs
+
+# Arquivos do sistema e editores
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

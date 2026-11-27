@@ -1,0 +1,71 @@
+AULA 24 — OFICINA DE INTEGRAÇÃO
+28/11/2026 — 60 minutos — aproximadamente 12 anos
+Tema: Tecnologia no nosso dia a dia
+
+COMO ABRIR
+Abra index.html no Chrome ou Edge. Mantenha estilo.css e aula.js na mesma pasta.
+Não precisa instalar nada ou iniciar um servidor. Use o botão Tela cheia.
+Setas: navegar. Espaço: avançar. F: tela cheia. Home/End: início/fim.
+O seletor leva diretamente a uma prática. O botão Guia traz a preparação.
+O cronômetro começa apenas quando você clica em iniciar. Trocar o slide o reinicia.
+Ctrl+P imprime todos os slides, com respostas incluídas, ou permite salvar em PDF.
+
+PREPARAÇÃO DO PROFESSOR
+Um computador por aluno com Word, Excel e PowerPoint disponíveis.
+Abra os aplicativos antes da aula. Teste o projetor e a leitura do fundo da sala.
+Escolha onde os alunos salvarão as pastas e como guardarão os arquivos para a aula 25.
+Não é necessário e-mail, conta nova ou envio de dados pessoais.
+A apresentação é offline. Para a pesquisa, use a internet ou o exemplo de apoio dos slides 3 e 4.
+O planejamento pressupõe um computador por aluno. Cada estudante salva seu trabalho
+na pasta Aula24_SeuNome. Não há atividade em dupla ou apresentação oral.
+
+OBJETIVO E ENTREGAS
+Integrar pesquisa com fonte identificada, resumo autoral, tabela com SOMA e gráfico,
+e uma apresentação curta. Cada aluno salva Resumo.docx, Tecnologia.xlsx e Apresentacao.pptx.
+Os dados são fictícios: Computador 20, Celular 12, Tablet 8. Total 40 votos.
+A votação imaginária pergunta qual dispositivo cada aluno escolheria para um trabalho escolar.
+Cada participante escolhe uma opção. Não são dados reais nem indicam posse dos aparelhos.
+Todos os enunciados, dados, modelos, instruções e critérios estão projetados nos slides.
+
+TEMPO
+00–05: abertura e pasta. 05–12: pesquisa. 12–25: Word.
+25–40: Excel. 40–55: PowerPoint. 55–60: revisão individual e conferência no computador.
+São 17 slides. Os tempos de cada slide incluem leitura e execução, não são tempo adicional.
+Mantenha os slides de prática visíveis durante o trabalho.
+Se a turma atrasar, use a tabela no lugar do gráfico no PowerPoint, conforme slide 13.
+Não gaste o tempo da prática com efeitos, imagens ou ajustes decorativos.
+Para quem terminar cedo: revisar frases, conferir fórmulas e conferir se os arquivos estão salvos.
+
+RELAÇÃO COM O CRONOGRAMA ENVIADO
+Aulas 01–04: operação do computador e organização dos arquivos.
+Aulas 05–08: pesquisa, fontes e segurança. E-mail e nuvem ficam fora do essencial da oficina.
+Aulas 09–13: escrita, formatação e revisão no Word.
+Aulas 14–19: células, números, SOMA e gráfico. SE, MÉDIA, MÁXIMO e MÍNIMO não são
+exigidos nesta aula, para caber em 60 minutos e manter o foco na integração.
+Aulas 20–23: criação de slides, conteúdo legível e fala em público.
+Aula 24: oficina de integração conforme o cronograma.
+Aula 25: apresentação dos trabalhos finais.
+Análise baseada nos temas do cronograma da imagem enviada. Apostilas e slides anteriores
+não foram fornecidos, portanto não se presume domínio individual das habilidades.
+
+FONTE DO TEXTO DE APOIO
+IFAM — Informática Básica, Conceitos iniciais, Parte 1, seções 2 e 5.
+https://sites.google.com/ifam.edu.br/pibex-maues-goprofessores/conceitos-iniciais/infbas
+Consulta: 27/11/2026. O texto de apoio é uma síntese didática, não uma citação literal.
+
+PESQUISA E RESUMO SIMPLIFICADOS
+Pesquisar no Google: exemplos de tecnologia no dia a dia.
+O professor ajuda a escolher uma página e conferir quem publicou.
+O aluno escolhe um exemplo e descobre para que serve, sem precisar fazer outra pesquisa.
+No Word: título, três frases, nome e endereço da página.
+As frases dizem qual é a tecnologia, para que serve e como usá-la no cotidiano.
+O slide 4 mostra um exemplo completo. O slide 5 fica projetado durante a escrita.
+Não é necessário elaborar proposta, quiz ou projeto para a escola.
+
+CONFERÊNCIA INDIVIDUAL
+Os professores olham diretamente os arquivos no computador de cada aluno.
+Comece a conferência durante as práticas, para não concentrar toda a turma nos minutos finais.
+55–58: o aluno revisa e salva os três arquivos. 58–60: conferência final dos professores.
+Critérios: Word com três frases e fonte; Excel com tabela, soma 40 e gráfico;
+PowerPoint com três slides e dados identificados como fictícios.
+Quem termina mantém os arquivos abertos e avisa o professor. Não haverá fala para a turma.
