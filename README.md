@@ -4,7 +4,7 @@ Oficina de integração para alunos de aproximadamente 12 anos, com duração de
 
 ## Abrir a aula
 
-Baixe o repositório e abra `Aula-24.html` no Chrome ou Edge. Esse arquivo reúne HTML, CSS e JavaScript e funciona sem instalação ou servidor.
+Baixe o repositório e abra `index.html` no Chrome ou Edge. Esse arquivo reúne HTML, CSS e JavaScript e funciona sem instalação ou servidor.
 
 - Clique em **Tela cheia** para projetar.
 - Use as setas ou a barra de espaço para navegar.
@@ -27,7 +27,7 @@ O trabalho é individual, sem apresentação oral. Cada aluno precisa de um comp
 
 ## Organização dos arquivos
 
-- `Aula-24.html`: versão completa em um único arquivo, para uso no projetor.
+- `index.html`: versão completa em um único arquivo, para uso no projetor.
 - `Aula-24-material.zip`: pacote com a apresentação, os arquivos editáveis e o guia.
 - `aula-24/index.html`: estrutura da apresentação com arquivos separados.
 - `aula-24/estilo.css`: aparência e adaptação para projeção e impressão.
@@ -48,3 +48,4 @@ Para editar, altere os arquivos em `aula-24/` e abra `aula-24/index.html`. A ver
 | 55–60 min | Revisão individual e conferência no computador |
 
 A oficina retoma os temas do cronograma das aulas anteriores. O texto de apoio sobre computadores usa o material [Conceitos iniciais do IFAM](https://sites.google.com/ifam.edu.br/pibex-maues-goprofessores/conceitos-iniciais/infbas). Os votos usados na planilha são fictícios.
+

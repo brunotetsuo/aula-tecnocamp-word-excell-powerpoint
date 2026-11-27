@@ -3,7 +3,8 @@ AULA 24 — OFICINA DE INTEGRAÇÃO
 Tema: Tecnologia no nosso dia a dia
 
 COMO ABRIR
-Abra index.html no Chrome ou Edge. Mantenha estilo.css e aula.js na mesma pasta.
+Abra o index.html da raiz no Chrome ou Edge. Ele reúne toda a apresentação.
+Para editar, use aula-24/index.html com estilo.css e aula.js na mesma pasta.
 Não precisa instalar nada ou iniciar um servidor. Use o botão Tela cheia.
 Setas: navegar. Espaço: avançar. F: tela cheia. Home/End: início/fim.
 O seletor leva diretamente a uma prática. O botão Guia traz a preparação.
@@ -69,3 +70,4 @@ Comece a conferência durante as práticas, para não concentrar toda a turma no
 Critérios: Word com três frases e fonte; Excel com tabela, soma 40 e gráfico;
 PowerPoint com três slides e dados identificados como fictícios.
 Quem termina mantém os arquivos abertos e avisa o professor. Não haverá fala para a turma.
+
